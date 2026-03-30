@@ -1,8 +1,10 @@
-/** @type {import('next').NextConfig} */
 const nextConfig = {
+  output: "export",
+  trailingSlash: true,
   reactCompiler: true,
 
   images: {
+    unoptimized: true, // IMPORTANT for S3
     remotePatterns: [
       {
         protocol: "https",
